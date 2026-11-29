@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T16:11:39.329Z",
+  "generatedAt": "2026-11-29T22:40:35.509Z",
   "totalFetched": 1000,
-  "failed": 623,
-  "count": 377,
+  "failed": 622,
+  "count": 378,
   "leaderboard": [
     {
       "rank": 1,
@@ -17,7 +17,7 @@
       "rank": 2,
       "id": 34,
       "username": "Xavier",
-      "followers": 118,
+      "followers": 119,
       "avatar": "https://trellis.consciousb.one/dynamic/avatars/avatar_34_aca7431b.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=34",
       "verified": true
@@ -2904,6 +2904,15 @@
     },
     {
       "rank": 184,
+      "id": 381,
+      "username": "azz         Verified",
+      "followers": 2,
+      "avatar": "http://trls.uk/dynamic/avatars/381_1795723606.jpg",
+      "profile": "https://trellis.consciousb.one/web/user.php?id=381",
+      "verified": true
+    },
+    {
+      "rank": 184,
       "id": 382,
       "username": "jabawoki",
       "followers": 2,
@@ -3191,7 +3200,7 @@
       "verified": true
     },
     {
-      "rank": 355,
+      "rank": 356,
       "id": 191,
       "username": "npcbot",
       "followers": 1,
@@ -3200,7 +3209,7 @@
       "verified": true
     },
     {
-      "rank": 355,
+      "rank": 356,
       "id": 324,
       "username": "Aman42",
       "followers": 1,
@@ -3209,16 +3218,7 @@
       "verified": true
     },
     {
-      "rank": 355,
-      "id": 381,
-      "username": "azz         Verified",
-      "followers": 1,
-      "avatar": "http://trls.uk/dynamic/avatars/381_1795723606.jpg",
-      "profile": "https://trellis.consciousb.one/web/user.php?id=381",
-      "verified": true
-    },
-    {
-      "rank": 355,
+      "rank": 356,
       "id": 435,
       "username": "nitrografx3000",
       "followers": 1,
@@ -3227,7 +3227,7 @@
       "verified": false
     },
     {
-      "rank": 355,
+      "rank": 356,
       "id": 436,
       "username": "Count_Crimsonwire",
       "followers": 1,
@@ -3236,7 +3236,7 @@
       "verified": false
     },
     {
-      "rank": 355,
+      "rank": 356,
       "id": 437,
       "username": "imyahirsanchez",
       "followers": 1,
@@ -3245,7 +3245,7 @@
       "verified": true
     },
     {
-      "rank": 355,
+      "rank": 356,
       "id": 438,
       "username": "Lecreusetxcx",
       "followers": 1,
@@ -3254,7 +3254,7 @@
       "verified": false
     },
     {
-      "rank": 355,
+      "rank": 356,
       "id": 439,
       "username": "Bryson",
       "followers": 1,
@@ -3263,7 +3263,7 @@
       "verified": false
     },
     {
-      "rank": 355,
+      "rank": 356,
       "id": 441,
       "username": "ItsCrystal",
       "followers": 1,
@@ -3272,7 +3272,7 @@
       "verified": false
     },
     {
-      "rank": 355,
+      "rank": 356,
       "id": 444,
       "username": "kadzzyx",
       "followers": 1,
@@ -3281,7 +3281,7 @@
       "verified": true
     },
     {
-      "rank": 355,
+      "rank": 356,
       "id": 449,
       "username": "Elsansanok",
       "followers": 1,
@@ -3290,7 +3290,7 @@
       "verified": false
     },
     {
-      "rank": 355,
+      "rank": 356,
       "id": 451,
       "username": "rbanikip4s",
       "followers": 1,
@@ -3299,7 +3299,7 @@
       "verified": false
     },
     {
-      "rank": 355,
+      "rank": 356,
       "id": 452,
       "username": "Frutal",
       "followers": 1,
@@ -3308,7 +3308,7 @@
       "verified": false
     },
     {
-      "rank": 355,
+      "rank": 356,
       "id": 457,
       "username": "neversettled",
       "followers": 1,
@@ -3317,7 +3317,7 @@
       "verified": true
     },
     {
-      "rank": 355,
+      "rank": 356,
       "id": 459,
       "username": "Shehab7237",
       "followers": 1,
@@ -3396,6 +3396,15 @@
       "avatar": "http://trls.uk/dynamic/avatars/avatar_454_e0883292.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=454",
       "verified": true
+    },
+    {
+      "rank": 370,
+      "id": 460,
+      "username": "DSGDASJDN",
+      "followers": 0,
+      "avatar": "http://trls.uk/static/da.png",
+      "profile": "https://trellis.consciousb.one/web/user.php?id=460",
+      "verified": false
     }
   ]
 }
