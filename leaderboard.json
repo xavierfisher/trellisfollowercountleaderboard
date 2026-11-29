@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T07:06:39.137Z",
+  "generatedAt": "2026-11-29T16:11:39.329Z",
   "totalFetched": 1000,
-  "failed": 624,
-  "count": 376,
+  "failed": 623,
+  "count": 377,
   "leaderboard": [
     {
       "rank": 1,
@@ -17,7 +17,7 @@
       "rank": 2,
       "id": 34,
       "username": "Xavier",
-      "followers": 117,
+      "followers": 118,
       "avatar": "https://trellis.consciousb.one/dynamic/avatars/avatar_34_aca7431b.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=34",
       "verified": true
@@ -35,7 +35,7 @@
       "rank": 4,
       "id": 3,
       "username": "Astro15         Verified",
-      "followers": 101,
+      "followers": 102,
       "avatar": "https://trellis.consciousb.one/dynamic/avatars/3_1787663057.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=3",
       "verified": true
@@ -80,7 +80,7 @@
       "rank": 9,
       "id": 14,
       "username": "RedTech",
-      "followers": 53,
+      "followers": 54,
       "avatar": "http://trls.uk/dynamic/avatars/avatar_14_8f19d9d4.png",
       "profile": "https://trellis.consciousb.one/web/user.php?id=14",
       "verified": true
@@ -124,9 +124,9 @@
     {
       "rank": 14,
       "id": 12,
-      "username": "AgentA         Verified",
+      "username": "Snephaniee         Verified",
       "followers": 32,
-      "avatar": "http://trls.uk/dynamic/avatars/avatar_12_874abfa1.png",
+      "avatar": "http://trls.uk/dynamic/avatars/avatar_12_12a48bac.png",
       "profile": "https://trellis.consciousb.one/web/user.php?id=12",
       "verified": true
     },
@@ -3317,7 +3317,16 @@
       "verified": true
     },
     {
-      "rank": 369,
+      "rank": 355,
+      "id": 459,
+      "username": "Shehab7237",
+      "followers": 1,
+      "avatar": "http://trls.uk/static/da.png",
+      "profile": "https://trellis.consciousb.one/web/user.php?id=459",
+      "verified": true
+    },
+    {
+      "rank": 370,
       "id": 365,
       "username": "antix",
       "followers": 0,
@@ -3326,7 +3335,16 @@
       "verified": false
     },
     {
-      "rank": 369,
+      "rank": 370,
+      "id": 430,
+      "username": "Effectss",
+      "followers": 0,
+      "avatar": "http://trls.uk/static/da.png",
+      "profile": "https://trellis.consciousb.one/web/user.php?id=430",
+      "verified": true
+    },
+    {
+      "rank": 370,
       "id": 431,
       "username": "swaggyjs04",
       "followers": 0,
@@ -3335,7 +3353,7 @@
       "verified": false
     },
     {
-      "rank": 369,
+      "rank": 370,
       "id": 442,
       "username": "Funnybunny",
       "followers": 0,
@@ -3344,7 +3362,7 @@
       "verified": false
     },
     {
-      "rank": 369,
+      "rank": 370,
       "id": 443,
       "username": "fuckbyte",
       "followers": 0,
@@ -3353,7 +3371,7 @@
       "verified": true
     },
     {
-      "rank": 369,
+      "rank": 370,
       "id": 446,
       "username": "slimjim05",
       "followers": 0,
@@ -3362,7 +3380,7 @@
       "verified": false
     },
     {
-      "rank": 369,
+      "rank": 370,
       "id": 450,
       "username": "cat",
       "followers": 0,
@@ -3371,21 +3389,12 @@
       "verified": true
     },
     {
-      "rank": 369,
+      "rank": 370,
       "id": 454,
       "username": "Fugals",
       "followers": 0,
       "avatar": "http://trls.uk/dynamic/avatars/avatar_454_e0883292.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=454",
-      "verified": true
-    },
-    {
-      "rank": 369,
-      "id": 459,
-      "username": "Shehab7237",
-      "followers": 0,
-      "avatar": "http://trls.uk/static/da.png",
-      "profile": "https://trellis.consciousb.one/web/user.php?id=459",
       "verified": true
     }
   ]
