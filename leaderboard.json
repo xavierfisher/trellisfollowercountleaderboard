@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:27:08.151Z",
+  "generatedAt": "2026-12-05T09:33:03.284Z",
   "totalFetched": 1000,
   "failed": 612,
   "count": 388,
@@ -116,7 +116,7 @@
       "rank": 13,
       "id": 96,
       "username": "thomassanders         Verified",
-      "followers": 37,
+      "followers": 38,
       "avatar": "http://vines.s3.amazonaws.com/v/avatars/B41B41E5-B242-4ED5-B2FF-6E9D790DD03B-8147-000008DB5621E9F4.jpg?versionId=lyTonffRZqXJstBg7loUwx0p2NxQcj.C",
       "profile": "https://trellis.consciousb.one/web/user.php?id=96",
       "verified": true
@@ -367,9 +367,9 @@
     {
       "rank": 40,
       "id": 141,
-      "username": "someone_idk",
+      "username": "LAPFOX",
       "followers": 10,
-      "avatar": "http://trls.uk/dynamic/avatars/141_1796412698.jpg",
+      "avatar": "http://trls.uk/dynamic/avatars/141_1796451112.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=141",
       "verified": true
     },
