@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T18:22:38.341Z",
+  "generatedAt": "2026-12-06T00:18:51.413Z",
   "totalFetched": 1000,
-  "failed": 610,
-  "count": 390,
+  "failed": 609,
+  "count": 391,
   "leaderboard": [
     {
       "rank": 1,
@@ -1908,7 +1908,7 @@
       "id": 134,
       "username": "derrionco2313",
       "followers": 2,
-      "avatar": "https://trellis.consciousb.one/dynamic/avatars/134_1786246030.jpg",
+      "avatar": "http://trls.uk/dynamic/avatars/avatar_134_061fe1d7.png",
       "profile": "https://trellis.consciousb.one/web/user.php?id=134",
       "verified": true
     },
@@ -3512,6 +3512,15 @@
       "followers": 0,
       "avatar": "http://trls.uk/dynamic/avatars/avatar_474_cedf9508.png",
       "profile": "https://trellis.consciousb.one/web/user.php?id=474",
+      "verified": false
+    },
+    {
+      "rank": 376,
+      "id": 476,
+      "username": "edeciacontreras",
+      "followers": 0,
+      "avatar": "http://trls.uk/static/da.png",
+      "profile": "https://trellis.consciousb.one/web/user.php?id=476",
       "verified": false
     }
   ]
