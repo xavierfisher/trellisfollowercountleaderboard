@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:55:38.031Z",
+  "generatedAt": "2026-12-07T03:57:41.428Z",
   "totalFetched": 1000,
   "failed": 604,
   "count": 396,
@@ -8,7 +8,7 @@
       "rank": 1,
       "id": 47,
       "username": "zachking         Verified",
-      "followers": 150,
+      "followers": 151,
       "avatar": "http://vines.s3.amazonaws.com/r/avatars/8B7C4D1C43989321337627697152_1c8c3b66554.3.2_gFUQczJD5TTWOHv1D.29VSre6aYY4WISIjqqMNpL6lErU16rQVlQd3VwRhAiTzvd.jpg?versionId=VeRx1.1B.9PEDYXTT2dEJtnrNPn_lwvh",
       "profile": "https://trellis.consciousb.one/web/user.php?id=47",
       "verified": true
@@ -3393,9 +3393,9 @@
       "id": 482,
       "username": "RLH829",
       "followers": 1,
-      "avatar": "http://trls.uk/static/da.png",
+      "avatar": "http://trls.uk/dynamic/avatars/avatar_482_60d1d688.png",
       "profile": "https://trellis.consciousb.one/web/user.php?id=482",
-      "verified": false
+      "verified": true
     },
     {
       "rank": 378,
