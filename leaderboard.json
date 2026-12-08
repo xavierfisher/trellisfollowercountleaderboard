@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T14:44:07.230Z",
+  "generatedAt": "2026-12-08T03:50:11.136Z",
   "totalFetched": 1000,
-  "failed": 604,
-  "count": 396,
+  "failed": 603,
+  "count": 397,
   "leaderboard": [
     {
       "rank": 1,
       "id": 47,
       "username": "zachking         Verified",
-      "followers": 152,
+      "followers": 153,
       "avatar": "http://vines.s3.amazonaws.com/r/avatars/8B7C4D1C43989321337627697152_1c8c3b66554.3.2_gFUQczJD5TTWOHv1D.29VSre6aYY4WISIjqqMNpL6lErU16rQVlQd3VwRhAiTzvd.jpg?versionId=VeRx1.1B.9PEDYXTT2dEJtnrNPn_lwvh",
       "profile": "https://trellis.consciousb.one/web/user.php?id=47",
       "verified": true
@@ -230,7 +230,16 @@
       "verified": true
     },
     {
-      "rank": 26,
+      "rank": 24,
+      "id": 45,
+      "username": "MavrikSB         Verified",
+      "followers": 16,
+      "avatar": "http://trls.uk/dynamic/avatars/45_1791601654.jpg",
+      "profile": "https://trellis.consciousb.one/web/user.php?id=45",
+      "verified": true
+    },
+    {
+      "rank": 27,
       "id": 21,
       "username": "aidenlovesstuff",
       "followers": 15,
@@ -239,16 +248,7 @@
       "verified": true
     },
     {
-      "rank": 26,
-      "id": 45,
-      "username": "MavrikSB         Verified",
-      "followers": 15,
-      "avatar": "http://trls.uk/dynamic/avatars/45_1791601654.jpg",
-      "profile": "https://trellis.consciousb.one/web/user.php?id=45",
-      "verified": true
-    },
-    {
-      "rank": 26,
+      "rank": 27,
       "id": 124,
       "username": "daz_black         Verified",
       "followers": 15,
@@ -646,9 +646,9 @@
     {
       "rank": 62,
       "id": 174,
-      "username": "Justdancegame",
+      "username": "Summer_0",
       "followers": 6,
-      "avatar": "http://trls.uk/dynamic/avatars/174_1793310119.jpg",
+      "avatar": "http://trls.uk/dynamic/avatars/174_1796686343.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=174",
       "verified": true
     },
@@ -3359,7 +3359,7 @@
       "followers": 1,
       "avatar": "http://trls.uk/static/da.png",
       "profile": "https://trellis.consciousb.one/web/user.php?id=460",
-      "verified": false
+      "verified": true
     },
     {
       "rank": 359,
@@ -3537,7 +3537,7 @@
       "id": 476,
       "username": "edeciacontreras",
       "followers": 0,
-      "avatar": "http://trls.uk/static/da.png",
+      "avatar": "http://trls.uk/dynamic/avatars/avatar_476_1fa06bc2.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=476",
       "verified": true
     },
@@ -3548,6 +3548,15 @@
       "followers": 0,
       "avatar": "http://trls.uk/static/da.png",
       "profile": "https://trellis.consciousb.one/web/user.php?id=477",
+      "verified": false
+    },
+    {
+      "rank": 378,
+      "id": 478,
+      "username": "RyZe",
+      "followers": 0,
+      "avatar": "http://trls.uk/dynamic/avatars/avatar_478_79800af1.webp",
+      "profile": "https://trellis.consciousb.one/web/user.php?id=478",
       "verified": false
     },
     {
