@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T03:50:11.136Z",
+  "generatedAt": "2026-12-08T14:57:37.207Z",
   "totalFetched": 1000,
-  "failed": 603,
-  "count": 397,
+  "failed": 602,
+  "count": 398,
   "leaderboard": [
     {
       "rank": 1,
@@ -17,7 +17,7 @@
       "rank": 2,
       "id": 34,
       "username": "Xavier",
-      "followers": 123,
+      "followers": 122,
       "avatar": "https://trellis.consciousb.one/dynamic/avatars/avatar_34_aca7431b.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=34",
       "verified": true
@@ -35,7 +35,7 @@
       "rank": 4,
       "id": 3,
       "username": "Astro15         Verified",
-      "followers": 105,
+      "followers": 104,
       "avatar": "https://trellis.consciousb.one/dynamic/avatars/3_1787663057.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=3",
       "verified": true
@@ -675,7 +675,7 @@
       "id": 363,
       "username": "astro         Verified",
       "followers": 6,
-      "avatar": "http://trls.uk/dynamic/avatars/avatar_363_bcd8ae23.jpg",
+      "avatar": "http://trls.uk/dynamic/avatars/avatar_363_3beb33ee.png",
       "profile": "https://trellis.consciousb.one/web/user.php?id=363",
       "verified": true
     },
@@ -1240,9 +1240,9 @@
     {
       "rank": 127,
       "id": 122,
-      "username": "marijesbistro1986",
+      "username": "wieismarije",
       "followers": 3,
-      "avatar": "https://trellis.consciousb.one/dynamic/avatars/122_1788720325.jpg",
+      "avatar": "http://trls.uk/dynamic/avatars/122_1796713716.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=122",
       "verified": true
     },
@@ -2931,15 +2931,6 @@
     },
     {
       "rank": 189,
-      "id": 382,
-      "username": "jabawoki",
-      "followers": 2,
-      "avatar": "http://trls.uk/dynamic/avatars/avatar_382_3bb77093.png",
-      "profile": "https://trellis.consciousb.one/web/user.php?id=382",
-      "verified": true
-    },
-    {
-      "rank": 189,
       "id": 383,
       "username": "TheTallyHallFan",
       "followers": 2,
@@ -3227,7 +3218,7 @@
       "verified": true
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 191,
       "username": "npcbot",
       "followers": 1,
@@ -3236,7 +3227,7 @@
       "verified": true
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 324,
       "username": "Aman42",
       "followers": 1,
@@ -3245,7 +3236,16 @@
       "verified": true
     },
     {
-      "rank": 359,
+      "rank": 358,
+      "id": 382,
+      "username": "jabawoki",
+      "followers": 1,
+      "avatar": "http://trls.uk/dynamic/avatars/avatar_382_3bb77093.png",
+      "profile": "https://trellis.consciousb.one/web/user.php?id=382",
+      "verified": false
+    },
+    {
+      "rank": 358,
       "id": 435,
       "username": "nitrografx3000",
       "followers": 1,
@@ -3254,7 +3254,7 @@
       "verified": false
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 436,
       "username": "Count_Crimsonwire",
       "followers": 1,
@@ -3263,7 +3263,7 @@
       "verified": false
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 437,
       "username": "imyahirsanchez",
       "followers": 1,
@@ -3272,7 +3272,7 @@
       "verified": true
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 438,
       "username": "Lecreusetxcx",
       "followers": 1,
@@ -3281,7 +3281,7 @@
       "verified": false
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 439,
       "username": "Bryson",
       "followers": 1,
@@ -3290,7 +3290,7 @@
       "verified": false
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 441,
       "username": "ItsCrystal",
       "followers": 1,
@@ -3299,7 +3299,7 @@
       "verified": false
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 444,
       "username": "kadzzyx",
       "followers": 1,
@@ -3308,7 +3308,7 @@
       "verified": true
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 449,
       "username": "Elsansanok",
       "followers": 1,
@@ -3317,7 +3317,7 @@
       "verified": false
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 450,
       "username": "cat",
       "followers": 1,
@@ -3326,7 +3326,7 @@
       "verified": true
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 451,
       "username": "rbanikip4s",
       "followers": 1,
@@ -3335,7 +3335,7 @@
       "verified": false
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 452,
       "username": "Frutal",
       "followers": 1,
@@ -3344,7 +3344,7 @@
       "verified": false
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 454,
       "username": "Fugals",
       "followers": 1,
@@ -3353,7 +3353,7 @@
       "verified": true
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 460,
       "username": "DSGDASJDN",
       "followers": 1,
@@ -3362,7 +3362,7 @@
       "verified": true
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 467,
       "username": "Duongvines2013",
       "followers": 1,
@@ -3371,7 +3371,7 @@
       "verified": false
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 470,
       "username": "maxgaming",
       "followers": 1,
@@ -3380,7 +3380,7 @@
       "verified": true
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 475,
       "username": "fcbarcelona         Verified",
       "followers": 1,
@@ -3389,7 +3389,7 @@
       "verified": true
     },
     {
-      "rank": 359,
+      "rank": 358,
       "id": 482,
       "username": "RLH829",
       "followers": 1,
@@ -3557,6 +3557,15 @@
       "followers": 0,
       "avatar": "http://trls.uk/dynamic/avatars/avatar_478_79800af1.webp",
       "profile": "https://trellis.consciousb.one/web/user.php?id=478",
+      "verified": false
+    },
+    {
+      "rank": 378,
+      "id": 479,
+      "username": "kwahli",
+      "followers": 0,
+      "avatar": "http://trls.uk/static/da.png",
+      "profile": "https://trellis.consciousb.one/web/user.php?id=479",
       "verified": false
     },
     {
