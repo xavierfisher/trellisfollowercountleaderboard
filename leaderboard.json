@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T03:44:25.317Z",
+  "generatedAt": "2026-12-10T18:58:26.420Z",
   "totalFetched": 1000,
-  "failed": 599,
-  "count": 401,
+  "failed": 598,
+  "count": 402,
   "leaderboard": [
     {
       "rank": 1,
@@ -26,7 +26,7 @@
       "rank": 3,
       "id": 2,
       "username": "ConsciousBone         Verified",
-      "followers": 107,
+      "followers": 106,
       "avatar": "https://trellis.consciousb.one/dynamic/avatars/avatar_2_18092d0a.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=2",
       "verified": true
@@ -35,7 +35,7 @@
       "rank": 4,
       "id": 3,
       "username": "Astro15         Verified",
-      "followers": 103,
+      "followers": 102,
       "avatar": "https://trellis.consciousb.one/dynamic/avatars/3_1787663057.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=3",
       "verified": true
@@ -80,7 +80,7 @@
       "rank": 9,
       "id": 14,
       "username": "RedTech",
-      "followers": 56,
+      "followers": 57,
       "avatar": "http://trls.uk/dynamic/avatars/avatar_14_c9d90a2b.png",
       "profile": "https://trellis.consciousb.one/web/user.php?id=14",
       "verified": true
@@ -3381,6 +3381,15 @@
     },
     {
       "rank": 357,
+      "id": 481,
+      "username": "thestremangame",
+      "followers": 1,
+      "avatar": "http://trls.uk/dynamic/avatars/avatar_481_195e14f2.jpg",
+      "profile": "https://trellis.consciousb.one/web/user.php?id=481",
+      "verified": false
+    },
+    {
+      "rank": 357,
       "id": 482,
       "username": "RLH829",
       "followers": 1,
@@ -3389,7 +3398,7 @@
       "verified": true
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 365,
       "username": "antix",
       "followers": 0,
@@ -3398,7 +3407,7 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 374,
       "username": "anthonyzzg",
       "followers": 0,
@@ -3407,7 +3416,7 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 430,
       "username": "Effectss",
       "followers": 0,
@@ -3416,7 +3425,7 @@
       "verified": true
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 431,
       "username": "swaggyjs04",
       "followers": 0,
@@ -3425,7 +3434,7 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 440,
       "username": "mushroomspanker",
       "followers": 0,
@@ -3434,7 +3443,7 @@
       "verified": true
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 442,
       "username": "Funnybunny",
       "followers": 0,
@@ -3443,7 +3452,7 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 443,
       "username": "fuckbyte",
       "followers": 0,
@@ -3452,7 +3461,7 @@
       "verified": true
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 446,
       "username": "slimjim05",
       "followers": 0,
@@ -3461,7 +3470,7 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 453,
       "username": "demidlike",
       "followers": 0,
@@ -3470,7 +3479,7 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 463,
       "username": "Isacool14",
       "followers": 0,
@@ -3479,7 +3488,7 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 464,
       "username": "dumjess",
       "followers": 0,
@@ -3488,7 +3497,7 @@
       "verified": true
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 465,
       "username": "Swumby",
       "followers": 0,
@@ -3497,7 +3506,7 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 466,
       "username": "phong2013",
       "followers": 0,
@@ -3506,7 +3515,7 @@
       "verified": true
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 468,
       "username": "st4rlight",
       "followers": 0,
@@ -3515,7 +3524,7 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 472,
       "username": "heddo",
       "followers": 0,
@@ -3524,7 +3533,7 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 474,
       "username": "JaxSepticeye",
       "followers": 0,
@@ -3533,7 +3542,7 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 476,
       "username": "edeciacontreras",
       "followers": 0,
@@ -3542,7 +3551,7 @@
       "verified": true
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 477,
       "username": "jordan",
       "followers": 0,
@@ -3551,7 +3560,7 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 478,
       "username": "RyZe",
       "followers": 0,
@@ -3560,7 +3569,7 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 479,
       "username": "kwahli",
       "followers": 0,
@@ -3569,7 +3578,7 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 480,
       "username": "iMusab",
       "followers": 0,
@@ -3578,16 +3587,7 @@
       "verified": false
     },
     {
-      "rank": 377,
-      "id": 481,
-      "username": "thestremangame",
-      "followers": 0,
-      "avatar": "http://trls.uk/dynamic/avatars/avatar_481_195e14f2.jpg",
-      "profile": "https://trellis.consciousb.one/web/user.php?id=481",
-      "verified": false
-    },
-    {
-      "rank": 377,
+      "rank": 378,
       "id": 483,
       "username": "f19",
       "followers": 0,
@@ -3596,7 +3596,7 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
       "id": 484,
       "username": "SkylerHD",
       "followers": 0,
@@ -3605,7 +3605,16 @@
       "verified": false
     },
     {
-      "rank": 377,
+      "rank": 378,
+      "id": 485,
+      "username": "FactyLover247",
+      "followers": 0,
+      "avatar": "http://trls.uk/static/da.png",
+      "profile": "https://trellis.consciousb.one/web/user.php?id=485",
+      "verified": false
+    },
+    {
+      "rank": 378,
       "id": 486,
       "username": "ZalksifyBurger",
       "followers": 0,
