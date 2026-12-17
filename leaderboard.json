@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T19:51:23.232Z",
+  "generatedAt": "2026-12-17T23:10:11.344Z",
   "totalFetched": 1000,
-  "failed": 579,
-  "count": 421,
+  "failed": 578,
+  "count": 422,
   "leaderboard": [
     {
       "rank": 1,
       "id": 47,
       "username": "zachking         Verified",
-      "followers": 159,
+      "followers": 160,
       "avatar": "http://vines.s3.amazonaws.com/r/avatars/8B7C4D1C43989321337627697152_1c8c3b66554.3.2_gFUQczJD5TTWOHv1D.29VSre6aYY4WISIjqqMNpL6lErU16rQVlQd3VwRhAiTzvd.jpg?versionId=VeRx1.1B.9PEDYXTT2dEJtnrNPn_lwvh",
       "profile": "https://trellis.consciousb.one/web/user.php?id=47",
       "verified": true
@@ -17,7 +17,7 @@
       "rank": 2,
       "id": 34,
       "username": "Xavier",
-      "followers": 124,
+      "followers": 125,
       "avatar": "https://trellis.consciousb.one/dynamic/avatars/avatar_34_aca7431b.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=34",
       "verified": true
@@ -26,7 +26,7 @@
       "rank": 3,
       "id": 2,
       "username": "ConsciousBone         Verified",
-      "followers": 109,
+      "followers": 110,
       "avatar": "https://trellis.consciousb.one/dynamic/avatars/avatar_2_18092d0a.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=2",
       "verified": true
@@ -44,7 +44,7 @@
       "rank": 5,
       "id": 23,
       "username": "iOS5Xclusive",
-      "followers": 101,
+      "followers": 102,
       "avatar": "https://trellis.consciousb.one/dynamic/avatars/23_1782716450.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=23",
       "verified": true
@@ -71,7 +71,7 @@
       "rank": 8,
       "id": 94,
       "username": "kingbach         Verified",
-      "followers": 74,
+      "followers": 75,
       "avatar": "http://vines.s3.amazonaws.com/r/avatars/5E743D1BB41073728639507505152_1e6a8742399.4.4.jpg?versionId=JIjnvXTkbWpjvk7glYZIXDqt187couHr",
       "profile": "https://trellis.consciousb.one/web/user.php?id=94",
       "verified": true
@@ -86,10 +86,10 @@
       "verified": true
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": 28,
       "username": "iiMorgan360",
-      "followers": 56,
+      "followers": 58,
       "avatar": "http://trls.uk/dynamic/avatars/28_1797212430.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=28",
       "verified": true
@@ -116,7 +116,7 @@
       "rank": 13,
       "id": 96,
       "username": "thomassanders         Verified",
-      "followers": 42,
+      "followers": 43,
       "avatar": "http://vines.s3.amazonaws.com/v/avatars/B41B41E5-B242-4ED5-B2FF-6E9D790DD03B-8147-000008DB5621E9F4.jpg?versionId=lyTonffRZqXJstBg7loUwx0p2NxQcj.C",
       "profile": "https://trellis.consciousb.one/web/user.php?id=96",
       "verified": true
@@ -428,7 +428,16 @@
       "verified": true
     },
     {
-      "rank": 48,
+      "rank": 46,
+      "id": 239,
+      "username": "Enderman_Tech",
+      "followers": 9,
+      "avatar": "https://trellis.consciousb.one/dynamic/avatars/avatar_239_ab15e33b.jpg",
+      "profile": "https://trellis.consciousb.one/web/user.php?id=239",
+      "verified": true
+    },
+    {
+      "rank": 49,
       "id": 22,
       "username": "⭐️Pancake⭐️",
       "followers": 8,
@@ -437,7 +446,7 @@
       "verified": true
     },
     {
-      "rank": 48,
+      "rank": 49,
       "id": 26,
       "username": "diberhaze",
       "followers": 8,
@@ -446,7 +455,7 @@
       "verified": true
     },
     {
-      "rank": 48,
+      "rank": 49,
       "id": 51,
       "username": "stick",
       "followers": 8,
@@ -455,7 +464,7 @@
       "verified": true
     },
     {
-      "rank": 48,
+      "rank": 49,
       "id": 63,
       "username": "Alizzar010",
       "followers": 8,
@@ -464,7 +473,7 @@
       "verified": true
     },
     {
-      "rank": 48,
+      "rank": 49,
       "id": 68,
       "username": "noah83",
       "followers": 8,
@@ -473,7 +482,7 @@
       "verified": true
     },
     {
-      "rank": 48,
+      "rank": 49,
       "id": 69,
       "username": "vinepreff",
       "followers": 8,
@@ -482,7 +491,7 @@
       "verified": true
     },
     {
-      "rank": 48,
+      "rank": 49,
       "id": 89,
       "username": "quenblackwell         Verified",
       "followers": 8,
@@ -491,7 +500,7 @@
       "verified": true
     },
     {
-      "rank": 48,
+      "rank": 49,
       "id": 185,
       "username": "canadawxr",
       "followers": 8,
@@ -500,16 +509,7 @@
       "verified": true
     },
     {
-      "rank": 48,
-      "id": 239,
-      "username": "Enderman_Tech",
-      "followers": 8,
-      "avatar": "https://trellis.consciousb.one/dynamic/avatars/avatar_239_ab15e33b.jpg",
-      "profile": "https://trellis.consciousb.one/web/user.php?id=239",
-      "verified": true
-    },
-    {
-      "rank": 48,
+      "rank": 49,
       "id": 308,
       "username": "Caesarbeazer",
       "followers": 8,
@@ -3750,12 +3750,21 @@
     },
     {
       "rank": 387,
+      "id": 501,
+      "username": "Nostalgia2016",
+      "followers": 0,
+      "avatar": "http://trls.uk/dynamic/avatars/501_1797541032.jpg",
+      "profile": "https://trellis.consciousb.one/web/user.php?id=501",
+      "verified": false
+    },
+    {
+      "rank": 387,
       "id": 504,
       "username": "Iamacasualguy",
       "followers": 0,
-      "avatar": "http://trls.uk/static/da.png",
+      "avatar": "http://trls.uk/dynamic/avatars/504_1797546820.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=504",
-      "verified": false
+      "verified": true
     },
     {
       "rank": 387,
