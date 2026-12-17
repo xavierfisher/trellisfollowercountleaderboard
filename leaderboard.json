@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:25:03.825Z",
+  "generatedAt": "2026-12-17T19:51:23.232Z",
   "totalFetched": 1000,
   "failed": 579,
   "count": 421,
@@ -35,7 +35,7 @@
       "rank": 4,
       "id": 3,
       "username": "Astro15         Verified",
-      "followers": 104,
+      "followers": 105,
       "avatar": "https://trellis.consciousb.one/dynamic/avatars/3_1787663057.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=3",
       "verified": true
@@ -53,7 +53,7 @@
       "rank": 6,
       "id": 1,
       "username": "calvink19         Verified",
-      "followers": 93,
+      "followers": 94,
       "avatar": "https://trellis.consciousb.one/dynamic/avatars/1_1782614657.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=1",
       "verified": true
@@ -3773,7 +3773,7 @@
       "followers": 0,
       "avatar": "http://trls.uk/static/da.png",
       "profile": "https://trellis.consciousb.one/web/user.php?id=506",
-      "verified": false
+      "verified": true
     },
     {
       "rank": 387,
