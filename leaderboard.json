@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:24:21.949Z",
+  "generatedAt": "2026-12-18T15:10:04.158Z",
   "totalFetched": 1000,
   "failed": 577,
   "count": 423,
@@ -161,7 +161,7 @@
       "rank": 18,
       "id": 15,
       "username": "Regnbuebork",
-      "followers": 27,
+      "followers": 28,
       "avatar": "https://trellis.consciousb.one/dynamic/avatars/15_1782681781.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=15",
       "verified": true
