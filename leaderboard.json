@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T02:01:29.510Z",
+  "generatedAt": "2026-12-19T07:43:44.083Z",
   "totalFetched": 1000,
   "failed": 577,
   "count": 423,
@@ -44,7 +44,7 @@
       "rank": 5,
       "id": 23,
       "username": "iOS5Xclusive",
-      "followers": 102,
+      "followers": 103,
       "avatar": "https://trellis.consciousb.one/dynamic/avatars/23_1782716450.jpg",
       "profile": "https://trellis.consciousb.one/web/user.php?id=23",
       "verified": true
